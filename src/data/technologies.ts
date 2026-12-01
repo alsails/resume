@@ -8,7 +8,7 @@ const technologies: TechnologyGroup[][] = [
         { name: "HTML5", icon: "/images/technologies/html5.svg" },
         { name: "CSS3", icon: "/images/technologies/css.svg" },
         { name: "SCSS / Sass", icon: "/images/technologies/sass.svg" },
-        { name: "JavaScript", icon: "/images/technologies/javascript.svg" },
+        { name: "JavaScript (ES6+)", icon: "/images/technologies/javascript.svg" },
         { name: "React", icon: "/images/technologies/react.svg" },
         { name: "React Router", icon: "/images/technologies/reactrouter.svg" },
         { name: "Vite", icon: "/images/technologies/vite.svg" },
@@ -42,14 +42,19 @@ const technologies: TechnologyGroup[][] = [
     {
       groupName: "Дополнительные технологии",
       technologies: [
-        { name: "TypeScript", icon: "/images/technologies/typescript.svg" },
         { name: "Java", icon: "/images/technologies/java.svg" },
         { name: "Spring Boot", icon: "/images/technologies/spring.svg" },
         { name: "MySQL", icon: "/images/technologies/mysql.svg" },
-        { name: "Node.js", icon: "/images/technologies/nodedotjs.svg" },
         { name: "Express.js", icon: "/images/technologies/express.svg" },
-        { name: "PostgreSQL", icon: "/images/technologies/postgresql.svg" },
+      ],
+    },
+    {
+      groupName: "Базовые знания",
+      technologies: [
+        { name: "TypeScript", icon: "/images/technologies/typescript.svg" },
+        { name: "Node.js", icon: "/images/technologies/nodedotjs.svg" },
         { name: "SQL", icon: "/images/technologies/database.svg" },
+        { name: "PostgreSQL", icon: "/images/technologies/postgresql.svg" },
       ],
     },
     {

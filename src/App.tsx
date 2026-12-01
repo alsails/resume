@@ -16,7 +16,7 @@ function App() {
         <ScrollProgress />
         <section id="home" className="hero">
           <div className="hero__content">
-            <p className="hero__profession">Разработчик веб-приложений</p>
+            <p className="hero__profession">Frontend-разработчик (React, JavaScript) — Junior</p>
             <h1 className="hero__title">Мария Погонина</h1>
             <p className="hero__description">
               Разрабатываю веб-интерфейсы на HTML, CSS/SCSS, JavaScript и React.
