@@ -1,0 +1,122 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("/fonts/Roboto-VariableFont_wdth,wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("/fonts/Roboto-Italic-VariableFont_wdth,wght.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --light-color: #f5f2f0;
+  --dark-color: #231f1f;
+  --font-main: "Roboto", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--light-color);
+  color: var(--dark-color);
+  font-family: var(--font-main);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-progress {
+  position: fixed;
+  z-index: 15;
+  top: 0;
+  right: 0;
+  width: 10px;
+  height: 100%;
+  background: #e7e1dd;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.scroll-progress__fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #8c7d74;
+  transform-origin: top;
+  pointer-events: none;
+}
+
+.scroll-progress:focus-visible {
+  outline: 2px solid var(--dark-color);
+  outline-offset: -2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body {
+    cursor: url("/images/cursor.svg") 4 3, auto;
+  }
+
+  html body :is(a, button, [role="button"]) {
+    cursor: url("/images/cursor-pointer.svg") 12 4, pointer;
+  }
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.875rem;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+main > section,
+main > .profile-sections {
+  margin-bottom: 6rem;
+}
+
+.profile-sections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.container {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+}
+
+.footer__content {
+  padding-block: 1.5rem;
+  color: #665f5b;
+  font-size: 0.875rem;
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  main > section,
+  main > .profile-sections {
+    margin-bottom: 4rem;
+  }
+
+  .profile-sections {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+}
